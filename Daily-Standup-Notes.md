@@ -1,4 +1,4 @@
----Day 1 Standup---
+                                                ---Day 1 Standup---
 
 -Jordan Steltz: Decided their business to be a game publisher, assisted with Kanban board
 
@@ -13,8 +13,7 @@
 
 -John Bush: Decided their business to be grocery store, assisted with Kanban board
 
-
----Day 2 Standup---
+                                                ---Day 2 Standup---
 
 -Jordan Steltz: Worked and finished ERD, reformatted Kanban Board; 
  Roadblock: figuring out what was necessary for the ERD
@@ -33,7 +32,7 @@
 -John Bush: Worked and adjusted ERD based on feed back, reformatted Kanban Board; 
  Roadblock: Understanding standard objects in relations to his business.
 
----Day 3 Standup---
+                                                ---Day 3 Standup---
 
 -Jordan Steltz: Started working on Development of Data model
  Roadblock: Unsure on required fields of other object
