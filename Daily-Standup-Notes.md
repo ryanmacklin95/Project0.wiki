@@ -32,3 +32,23 @@
 
 -John Bush: Worked and adjusted ERD based on feed back, reformatted Kanban Board; 
  Roadblock: Understanding standard objects in relations to his business.
+
+---Day 3 Standup---
+
+-Jordan Steltz: Started working on Development of Data model
+ Roadblock: Unsure on required fields of other object
+
+-Bo Kang: Worked on development of Data Model, mainly product
+ Roadblock: Difficulty understanding ERD feedback, Unsure on required fields of objects
+
+-Ryan Macklin: Worked on development of Data model,
+ Roadblock: Confused on the fields required for each object
+
+-Isaac Lopez: Finished Data Model design, hesitant to implement data model in sales force
+ Roadblock: Yet to receive Feedback on ERD 
+
+-Josh Cohen: Started development on Data model
+ Roadblock: Confused on relationship
+
+-John Bush: polished ERD, worked on Data model
+ Roadblock: Uncertain about implementation 
