@@ -51,3 +51,4 @@
 
 -John Bush: polished ERD, worked on Data model
  Roadblock: Uncertain about implementation 
+                                                ---Day 4 Standup---
