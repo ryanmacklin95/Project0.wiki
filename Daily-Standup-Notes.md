@@ -52,3 +52,23 @@
 -John Bush: polished ERD, worked on Data model
  Roadblock: Uncertain about implementation 
                                                 
+                                                ---Day 3 Standup---
+
+-Jordan Steltz: Worked on data model
+ Roadblock: Issues with users, unsure of how his two main profiles should have access to
+
+-Bo Kang: Working on Data model
+ Roadblock: ran into issues with record types
+
+-Ryan Macklin: finished data model, started working on security
+ Roadblock: worried if he forgot something with data model,  
+
+-Isaac Lopez: Worked on data model
+ Roadblock: Issues with users, cautious of what users should have, security could help 
+
+-Josh Cohen: Planning out Data model, Security, Hierarchy, and UI
+ Roadblock: 
+
+-John Bush: worked on data model
+ Roadblock: ran into issues with record types and defaults
+                                             
