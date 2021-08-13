@@ -52,7 +52,7 @@
 -John Bush: polished ERD, worked on Data model
  Roadblock: Uncertain about implementation 
                                                 
-                                                ---Day 3 Standup---
+                                                ---Day 4 Standup---
 
 -Jordan Steltz: Worked on data model
  Roadblock: Issues with users, unsure of how his two main profiles should have access to
