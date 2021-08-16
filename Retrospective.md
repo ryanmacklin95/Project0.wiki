@@ -8,7 +8,7 @@ Went well: ERD, Security
 ***
 
 Bo Kang:                                                                                                                                                      
-Went well: Incorporating UI 
+Went well: Incorporating UI                                                                                                                                      
           Roadblocks: reading curriculum/ being aware of test times; Planning phase of SDLC; Did not have a strong understanding of ERD and the context 
                       within salesforce 
 
@@ -26,8 +26,8 @@ Went well: Good grasp of ERD, Data model, and UI
 
 ***
 
-Josh Cohen: 
-Went well: Data modeling and planning during the week; UI                                                                                                               
+Josh Cohen:                                                                                                                                                          
+Went well: Data modeling and planning during the week; UI                                                                                                                   
 Roadblocks: Had create org a couple of times and went back to planning phase; Security settings slightly overwhelming
 
 ***
