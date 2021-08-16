@@ -1,4 +1,4 @@
-                                                            -- Retrospective Week 2 --
+                                                         -- Retrospective Week 2 --
 
 -Jordan Steltz: Went well: ERD, Security
                 Roadblocks: Creating custom objects/ What should be custom?; When are record types necessary?; UI; Time management           
