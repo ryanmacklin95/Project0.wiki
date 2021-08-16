@@ -21,8 +21,8 @@ Went well: migrating ERD into salesforce, creating objects, relationships, and f
 ***
 
 Isaac Lopez:                                                                                                                                                      
-Went well: Good grasp of ERD, Data model, and UI                                                                                                                   
-              Roadblocks: Following SDLC > growing away from "chaos" method towards a more organized format
+Went well: Good grasp of ERD and the relation ships involved; Applying the Data model into sells force, specifically creating objects, junctions, fields, and records; Felt strong and using and navigating the UI tools like lighting app builder.                                                                                                                 
+              Roadblocks: Following SDLC > growing away from "chaos" method towards a more organized format. I had issues of figuring where to start and running in to situations where working on one objected required something from another and would bounce around without finishing. To fix this for next time, I have a better understanding of the workflow involved with salesforce and will plan better now that I have more experience. 
 
 ***
 
