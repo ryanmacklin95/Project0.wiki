@@ -1,6 +1,5 @@
                                                            -- Retrospective Week 2 --
  
-***
 Jordan Steltz:                                                                                                                                                
 Went well: ERD, Security                                                                                                       
                 Roadblocks: Creating custom objects/ What should be custom?; When are record types necessary?; UI; Time 
@@ -21,7 +20,7 @@ Went well: migrating ERD into salesforce, creating objects, relationships, and f
 
 ***
 
-Isaac Lopez: 
+Isaac Lopez:                                                                                                                                                      
 Went well: Good grasp of ERD, Data model, and UI                                                                                                                   
               Roadblocks: Following SDLC > growing away from "chaos" method towards a more organized format
 
