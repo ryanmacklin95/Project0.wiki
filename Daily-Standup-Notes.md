@@ -72,3 +72,23 @@
 -John Bush: worked on data model
  Roadblock: ran into issues with record types and defaults
                                              
+                                                ---8/17 Standup---
+
+-Jordan Steltz: Worked on Application, cleaned up UI, set up VS code and did git badge
+ Roadblock: No roadblocks
+
+-Bo Kang: Worked on security/ field access
+ Roadblock: issues with access of list views to specific user profiles
+
+-Ryan Macklin: Made list views, fixed security issues restricting access to profiles through OWD
+ Roadblock: Had issues understanding record access ^ issue resolved 
+
+-Isaac Lopez: Expanded upon contacts, accounts, and products. Completed price book and demonstrated use of public groups
+ Roadblock: had issues applying permission sets to user due to non-active salesforce license, issue with necessity of a public group for security functions
+
+-Josh Cohen: Worked on security/ UI good, pretty much completed UI
+ Roadblock: had issues setting permissions to certain users ^ resolved
+
+-John Bush: Finished up record type, page layouts for each, and continued polishing UI
+ Roadblock: had issues providing permission set access due to non-active salesforce license ^ resolved
+                                             
