@@ -91,4 +91,24 @@
 
 -John Bush: Finished up record type, page layouts for each, and continued polishing UI
  Roadblock: had issues providing permission set access due to non-active salesforce license ^ resolved
-                                             
+      
+                                                ---8/18 Standup---
+
+-Jordan Steltz: Worked on apex
+ Roadblock: no roadblocks
+
+-Bo Kang: Worked on finishing up project 0 
+ Roadblock: Tried to limit access to specific records to 
+
+-Ryan Macklin: Looked over project, connected org to vscode 
+ Roadblock: no roadblocks
+
+-Isaac Lopez: Complete Permission set
+ Roadblock: price book issues, removing contracts from the order object
+
+-Josh Cohen: Had one-on-one, worked on security
+ Roadblock: security problems
+
+-John Bush: finishing projecting, making sure I have all the requirements
+ Roadblock: record type choice not showing up on certain objects
+                                                   
