@@ -112,3 +112,22 @@
 -John Bush: finishing projecting, making sure I have all the requirements
  Roadblock: record type choice not showing up on certain objects
                                                    
+                                                ---8/19 Standup---
+
+-Jordan Steltz: Worked on SOQL > got through challenge 2
+ Roadblock: had an exhausting day
+
+-Bo Kang: Worked mostly on Apex
+ Roadblock: getting used to the language, fixing chal. 3 so that it works for the general case and not just specific to the available records
+
+-Ryan Macklin: Focused on the challenges 
+ Roadblock: Still getting a grasp of relationship queries; ran into issues on chal. 5 understanding the instructions
+
+-Isaac Lopez: Worked on challenges, got through number 4, Project complete
+ Roadblock: had issues with syntax on update challenge 3, and tried to make chal. 1 a little more complicated
+
+-Josh Cohen: Worked on challenges, completed all challenges
+ Roadblock: Interpreting what the questions were asking.
+
+-John Bush: Worked on Apex got through number 4; Added a bit to project based on one-on-one feedback, still have a bit more to go.
+ Roadblock: wasn't able to complete number 5, and had an issue executing my code ^ resolved
