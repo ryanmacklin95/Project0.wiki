@@ -144,4 +144,4 @@ Isaac Lopez:  Planned out methods, was going to start writing them, but due to J
 
 Josh Cohen: Worked on triggers, going to start planning. Roadblock: deciding what the triggers will do.
 
-John Bush: absent for standup
+John Bush: Planned out trigger methods, began development Roadblock: making sure triggers are unique and provide a different function
