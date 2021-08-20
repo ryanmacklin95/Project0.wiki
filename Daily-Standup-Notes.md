@@ -131,3 +131,5 @@
 
 -John Bush: Worked on Apex got through number 4; Added a bit to project based on one-on-one feedback, still have a bit more to go.
  Roadblock: wasn't able to complete number 5, and had an issue executing my code ^ resolved
+
+                                                ---8/20 Standup---
