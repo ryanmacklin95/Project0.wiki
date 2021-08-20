@@ -133,3 +133,15 @@
  Roadblock: wasn't able to complete number 5, and had an issue executing my code ^ resolved
 
                                                 ---8/20 Standup---
+
+Jordan Steltz: Worked on triggers, needs to test triggers to see how they work.  Needs to change a text field to a picklist
+
+Bo Kang: Worked on planning triggers on paper, to figure out how everything was going to do what she wanted.  Needs to work on security in the org. Roadblock: scope of project part 2
+
+Ryan Macklin: Planned out 2 methods, had one on one. Roadblock: Scope of project part 2
+
+Isaac Lopez:  Planned out methods, was going to start writing them, but due to Jareds advice, was going to wait until learning about control flow.
+
+Josh Cohen: Worked on triggers, going to start planning. Roadblock: deciding what the triggers will do.
+
+John Bush: absent for standup
