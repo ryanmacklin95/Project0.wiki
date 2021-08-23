@@ -35,3 +35,27 @@ Roadblocks: Had create org a couple of times and went back to planning phase; Se
 John Bush:                                                                                                                                                              
 Went well: went back to planning phase and got a better understanding of data model and security settings                                                              
 Roadblocks: fixing unnecessary record types; scope of project; SDLC
+
+                                                           -- Retrospective Week 3 --
+
+Jordan Steltz: 
+
+***
+
+Bo Kang: 
+
+***
+
+Ryan Macklin:
+
+***
+
+Isaac Lopez: 
+
+***
+
+Josh Cohen: 
+
+***
+
+John Bush: 
