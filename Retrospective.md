@@ -38,24 +38,29 @@ Roadblocks: fixing unnecessary record types; scope of project; SDLC
 
                                                  -- Retrospective Week 3 --
 
-Jordan Steltz: 
+Jordan Steltz: Learning Apex along with triggers and handlers. 
+      Roadblock: didn't know how to effectively write triggers and handlers, solved this by using the trails in trailheads to better understand the basics, thinks they will be useful for upcoming topics for the course, felt that how they helped with the current part of the project was very helpful.  Picklist and rating labels: trouble understanding how to use them in triggers, solved this by utilizing SF forums and trial and error.
 
 ***
 
-Bo Kang: 
+Bo Kang: Learning SOQL Queries, DML statements, triggers, and testing. Been working on P0-2 triggers and testing
+     roadblock: apex syntax, and getting used to strongly typed languages, feel it will get better with practice.  Getting used to SOQL and Relationship Queries: trouble understanding it, somewhat solved by rewatching the lectures.  Future getting more apex practice, might try trailhead trails.
 
 ***
 
-Ryan Macklin:
+Ryan Mackin: Felt good moving into Apex, working with trigger and handler classes
+         Roadblock: had trouble getting used to SOQL and relationship queries, solved this by rewatchign the videos and doing a bit of online research
 
 ***
 
-Isaac Lopez: 
+Isaac Lopez: Testing and Apex, SOQL, and DML Got a good grasp of them. 
+        Big roadblock was applying them through the use of triggers and needing to have different classes for each one instead of needing different calls and different classes.  Coming up with triggers for P0 was tough, confident in two of them, but felt like the third was just thrown in.  Knows what he wants them to do, but trouble understanding why.
 
 ***
 
-Josh Cohen: 
+Josh Cohen: Understand the cores of Apex thanks to Java background, at first confused with SOQL and relationship queries, but feels like they have a decent understanding of everything we went over and did a lot of project planning, and is going to start doing a lot of coding and implementing.
 
 ***
 
-John Bush: 
+John Bush: Learned and planned triggers, finished one 
+        Roadblocks: getting a better understanding of the SOQL queries we can do, and having abetter understanding of the trigger operations so how to know when to use which in the context
