@@ -145,3 +145,18 @@ Isaac Lopez:  Planned out methods, was going to start writing them, but due to J
 Josh Cohen: Worked on triggers, going to start planning. Roadblock: deciding what the triggers will do.
 
 John Bush: Planned out trigger methods, began development Roadblock: making sure triggers are unique and provide a different function
+
+
+                                                ---8/23 Standup---
+
+Jordan Steltz: Did triggers and handlers. Going to start testing today drawback: Did not understand how to write them, started using trailhead to better understand how to write them.
+
+Bo Kang: Worked on triggers and handlers. Reviewed testing videos, hasn't started testing yet. Problem ran into: later realised id is its own data type, needs to figure out how to implement methods with id data type.
+
+Ryan Macklin: Wrote two triggers, still needs to test them, and figure out an idea for the third one, no roadblocks
+
+Isaac Lopez: Planned out all three triggers, currently has written out two triggers and handlers, and currently on third.  Roadblocks: figuring out sending emails to specific user, currently working on it
+
+Josh Cohen: In the planning phase for triggers still, going to start today for the first two, trying to figure out a third trigger idea.  
+
+John Bush: Did an outline of three trigger ideas, wrote some pseudo-code, implemented one, but still debugging, no real drawbacks.  
