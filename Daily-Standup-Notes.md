@@ -159,4 +159,19 @@ Isaac Lopez: Planned out all three triggers, currently has written out two trigg
 
 Josh Cohen: In the planning phase for triggers still, going to start today for the first two, trying to figure out a third trigger idea.  
 
-John Bush: Did an outline of three trigger ideas, wrote some pseudo-code, implemented one, but still debugging, no real drawbacks.  
+John Bush: Did an outline of three trigger ideas, wrote some pseudo-code, implemented one, but still debugging, no real drawbacks. 
+
+                                                 ---8/24 Standup--- 
+
+Jordan Steltz: Worked on triggers, had no real hangups or roadblocks, continuing to work on and finalize everything today 
+
+Bo Kang: worked on creating mock data from test helper to test triggers, but ran into issues, working on fixing those mistakes, still needs to do third trigger, coming up with ideas for it
+
+Ryan Macklin: Finished two triggers, still needs to test, assess code coverage Roadblock: coming up with a third idea
+
+Isaac Lopez: Last week finished testing mailing trigger on orders, currently working on the new triggers with a more simple idea due to time constraint. Roadblocks: half days work didn't save, had to restart/redesign, running into issue with handler communicating with trigger, currently working within the trigger until figured out how to solve the communication issue
+
+Josh Cohen: Came up with ideas, got them implemented, needs to start on testing, and figure out how to upload it to github
+
+John Bush: finished first trigger, finished planning the other two and started the second, but not the handler, going to today Roadblocks: within trigger, working with simple mistakes
+
