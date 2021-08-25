@@ -175,3 +175,30 @@ Josh Cohen: Came up with ideas, got them implemented, needs to start on testing,
 
 John Bush: finished first trigger, finished planning the other two and started the second, but not the handler, going to today Roadblocks: within trigger, working with simple mistakes
 
+                                                ---8/25 Standup---
+
+Jordan Steltz: Finish triggers and handlers Roadblock: setting the test handlers up and figuring out what to test
+
+Bo Kang: trying to get triggers to work Problems: method used keeps returning null values, tried a new method, but still hit the same issue, also had issues making mock data
+
+Ryan Macklin: Finished writing and testing triggers, Roadblocks: triggers not hitting 100% code coverage and can't figure out why
+
+Isaac Lopez: Got back to spot from day prior, did trigger rudimentary test, currently writing test code and trying to get to 75% code coverage
+
+Josh Cohen: started working on tests, found out there are a lot of things that were unusable Roadblocks: limited number of emails able to send
+
+John Bush: finished triggers, started testing, achieved 75% code coverage, but tests weren't robust Roadblocks: when trying to test orderupdate, having trouble making mock data because didn't have products inside the order, tried using seeAllData=true to test out one trigger
+
+                                                ---8/26 Standup---
+
+Jordan Steltz:
+
+Bo Kang:
+
+Ryan Macklin: 
+
+Isaac Lopez: 
+
+Josh Cohen: 
+
+John Bush: 
