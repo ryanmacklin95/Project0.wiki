@@ -191,6 +191,20 @@ John Bush: finished triggers, started testing, achieved 75% code coverage, but t
 
                                                 ---8/26 Standup---
 
+Jordan Steltz: finished triggers and testing
+
+Bo Kang: Roadblocks: triggers not working, got help from Jared, problem that compiler didn't recognize, making tests not available, hit API limit, so couldn't commit any new changes, but hit 93% code coverage with only one failed test
+
+Ryan Macklin: reviewed code, fixed triggers to get higher code coverage, no roadblocks
+
+Isaac Lopez: worked several hours due to test setup for orders being overly complicated, but figured it out, hit 97% code coverage, but knew how to get to 100, concern: don't know if there are enough tests, but has high coverage, github being a pain
+
+Josh Cohen: worked on tests, hit 92% code coverage, hit API limits, lost it, had to rewrite, but hit 100% code coverage in the end, but hit another API error so decided to just turn it in 
+
+John Bush: worked on and finished testing Roadblocks: working through errors
+
+                                                ---8/27 Standup---
+
 Jordan Steltz:
 
 Bo Kang:
