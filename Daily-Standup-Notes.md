@@ -205,14 +205,14 @@ John Bush: worked on and finished testing Roadblocks: working through errors
 
                                                 ---8/27 Standup---
 
-Jordan Steltz:
+Jordan Steltz: worked on workflows, brainstorming ideas Roadblocks: didn't know how email alerts worked or how to trigger them upon field updating to specific value
 
-Bo Kang:
+Bo Kang: worked on project, came up with 3 Roadblock: setting up flow process of deleting an account to delete related contact
 
-Ryan Macklin: 
+Ryan Macklin: finished approval processes Roadblocks: coming up with unique ideas 
 
 Isaac Lopez: 
 
-Josh Cohen: 
+Josh Cohen: still planning, messed around with reports 
 
-John Bush: 
+John Bush: started part 3 with planning and coming up with ideas Roadblocks: every idea seems unable to be implemented
