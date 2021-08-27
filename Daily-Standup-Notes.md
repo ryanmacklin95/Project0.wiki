@@ -211,7 +211,7 @@ Bo Kang: worked on project, came up with 3 Roadblock: setting up flow process of
 
 Ryan Macklin: finished approval processes Roadblocks: coming up with unique ideas 
 
-Isaac Lopez: 
+Isaac Lopez: designed 8 out of 10 ideas Roadblock: coming up with ideas
 
 Josh Cohen: still planning, messed around with reports 
 
