@@ -216,3 +216,17 @@ Isaac Lopez: designed 8 out of 10 ideas Roadblock: coming up with ideas
 Josh Cohen: still planning, messed around with reports 
 
 John Bush: started part 3 with planning and coming up with ideas Roadblocks: every idea seems unable to be implemented
+
+                                                ---8/27 Standup---
+
+Jordan Steltz: Worked on the process automations. Focused on the process builders. Tried to figure out how all the criteria would work out.
+
+Bo Kang: Worked on processes but has been getting an error in one of the process builder processes. Aiming to finish by the end of the day. Planning to work on presentation all day tomorrow
+
+Ryan Macklin: Worked on workflows and started validation rules. Managed to finish the workflows and worked on validation rules for phone fields. Used a former trigger idea for a workflow and found that it was much easier than trying to write it as a trigger.
+
+Isaac Lopez: Went over all the sales and marketing information like campaigns. Tried to implement all the processes that he had designed already earlier in the week.
+
+Josh Cohen: Did all the planning for as many of the process automations as I could think of and planned to work them out over the weekend. Managed to finish 8/10 over the weekend.
+
+John Bush: Tried to come up with ideas. Tried to work out a pretty complex formula for a process but ran into problems with pricebooks and trying to change prices for a discount type idea. Also reviewed the lectures to figure out how to work them all out. Also has to rework one because it is very similar to a trigger he made for part 2.
