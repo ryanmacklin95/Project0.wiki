@@ -217,7 +217,7 @@ Josh Cohen: still planning, messed around with reports
 
 John Bush: started part 3 with planning and coming up with ideas Roadblocks: every idea seems unable to be implemented
 
-                                                ---8/27 Standup---
+                                                ---8/28 Standup---
 
 Jordan Steltz: Worked on the process automations. Focused on the process builders. Tried to figure out how all the criteria would work out.
 
