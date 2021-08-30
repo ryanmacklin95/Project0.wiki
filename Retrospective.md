@@ -63,4 +63,34 @@ Josh Cohen: Understand the cores of Apex thanks to Java background, at first con
 ***
 
 John Bush: Learned and planned triggers, finished one 
-        Roadblocks: getting a better understanding of the SOQL queries we can do, and having abetter understanding of the trigger operations so how to know when to use which in the context
+        Roadblocks: getting a better understanding of the SOQL queries we can do, and having a better understanding of the trigger operations so how to know when to use which in the context
+
+                                                 -- Retrospective Week 3 --
+
+Jordan Steltz: Worked on triggers for the first part of the week. In the second half, worked on the automation processes. Planned out all the ideas for those processes
+      Roadblock: With triggers, felt like he didn't have a strong understanding. For validation rules, had trouble understanding where he could apply them.
+
+***
+
+Bo Kang: Worked on triggers for the first half of the week and automation processes in the second half. Finished 5 of the processes and has plans for the rest except for the validation rules. 
+     roadblock: Had trouble writing the triggers, especially on one to link contacts and accounts. Also ran into the API usage problem so was not able to finish writing and testing test methods. Turned in the project unfinished as a result. 
+
+***
+
+Ryan Mackin: Worked on the part 2 of the project for the first part of the week. Everything went relatively smoothly. For the rest of the information, felt kind of overwhelmed with the amount of information we received this week compared to previous weeks. Took extensive notes. For part 3 of the project, has most of it done
+         Roadblock: For the rest of the project, having trouble coming up with ideas that he can use.
+
+***
+
+Isaac Lopez: Had no problems writing triggers themselves because he kept them simple. Also had a good understanding of the automation processes because a lot of it felt familiar due to engineering background. Finished most of the automation processes. Just has to work on process builders and flows. Seeing improvement overall
+        Roadblock: Testing gave some problems because the testing process was very unfamiliar. Took much longer than writing the triggers themselves. Lost all notes so had to rewrite them which cut into process time.
+
+***
+
+Josh Cohen: Managed to finish writing all my triggers in the first half of the week pretty quickly. Spent most of the first half of the week writing the test classes. Second half of the week spent most of my time planning out what I would use the process automation for. Over the week finished most of my process automations.
+        Roadblock: Had trouble digesting all the information that was presented to us in the second half of the week.
+
+***
+
+John Bush: Beginning of the week already had all his triggers done. Managed to test code and got good coverage and passed all tests. Second half of the week, spent a lot of time reviewing all the information that we had covered and it showed positively in exams. Got most of the process automation done
+        Roadblocks: Writing tests took much longer than expected. Had trouble understanding how code coverage was covered. Had trouble with time management
