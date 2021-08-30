@@ -65,7 +65,7 @@ Josh Cohen: Understand the cores of Apex thanks to Java background, at first con
 John Bush: Learned and planned triggers, finished one 
         Roadblocks: getting a better understanding of the SOQL queries we can do, and having a better understanding of the trigger operations so how to know when to use which in the context
 
-                                                 -- Retrospective Week 3 --
+                                                 -- Retrospective Week 4 --
 
 Jordan Steltz: Worked on triggers for the first part of the week. In the second half, worked on the automation processes. Planned out all the ideas for those processes
       Roadblock: With triggers, felt like he didn't have a strong understanding. For validation rules, had trouble understanding where he could apply them.
