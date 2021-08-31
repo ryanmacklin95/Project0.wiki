@@ -231,7 +231,7 @@ Josh Cohen: Did all the planning for as many of the process automations as I cou
 
 John Bush: Tried to come up with ideas. Tried to work out a pretty complex formula for a process but ran into problems with pricebooks and trying to change prices for a discount type idea. Also reviewed the lectures to figure out how to work them all out. Also has to rework one because it is very similar to a trigger he made for part 2.
 
-                                                             ---8/29 Standup---
+                                                ---8/29 Standup---
 
 Jordan Steltz: Had problems getting an email process working, getting the same error as Ryan with a field not filled out.
 
