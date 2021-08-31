@@ -230,3 +230,17 @@ Isaac Lopez: Went over all the sales and marketing information like campaigns. T
 Josh Cohen: Did all the planning for as many of the process automations as I could think of and planned to work them out over the weekend. Managed to finish 8/10 over the weekend.
 
 John Bush: Tried to come up with ideas. Tried to work out a pretty complex formula for a process but ran into problems with pricebooks and trying to change prices for a discount type idea. Also reviewed the lectures to figure out how to work them all out. Also has to rework one because it is very similar to a trigger he made for part 2.
+
+                                                             ---8/29 Standup---
+
+Jordan Steltz: Had problems getting an email process working, getting the same error as Ryan with a field not filled out.
+
+Bo Kang: Finished up the last of her automated processes. Getting an error this morning that wasn't there. Also started working on the presentation.
+
+Ryan Macklin: Finished up the last of his automation processes. Flows went pretty smooth, but kept getting an error in process builder saying that one of the fields wasn't filled out. Tried multiple processes before scrapping the idea and making a new one.
+
+Isaac Lopez: Finished up all the automation processes. Only had trouble with one of the flows and was able to switch over to a new idea. Had issue with process builder where he would try to stop the process but it said there was a time trigger event.
+
+Josh Cohen: Finished up all the automation processes. Ran into trouble with the last process builder because it kept throwing new errors almost every time I ran it.
+
+John Bush: Finished up almost all the automation processes. Still has one to work on. Also started working on presentation.
