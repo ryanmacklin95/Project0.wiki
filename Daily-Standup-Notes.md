@@ -231,7 +231,7 @@ Josh Cohen: Did all the planning for as many of the process automations as I cou
 
 John Bush: Tried to come up with ideas. Tried to work out a pretty complex formula for a process but ran into problems with pricebooks and trying to change prices for a discount type idea. Also reviewed the lectures to figure out how to work them all out. Also has to rework one because it is very similar to a trigger he made for part 2.
 
-                                                ---8/29 Standup---
+                                                ---8/31 Standup---
 
 Jordan Steltz: Had problems getting an email process working, getting the same error as Ryan with a field not filled out.
 
@@ -244,3 +244,17 @@ Isaac Lopez: Finished up all the automation processes. Only had trouble with one
 Josh Cohen: Finished up all the automation processes. Ran into trouble with the last process builder because it kept throwing new errors almost every time I ran it.
 
 John Bush: Finished up almost all the automation processes. Still has one to work on. Also started working on presentation.
+
+                                                ---9/1 Standup---
+
+Jordan Steltz: Worked on presentation
+
+Bo Kang: Worked on presentation
+
+Ryan Macklin: Worked on presentation
+
+Isaac Lopez: Worked on presentation
+
+Josh Cohen: Worked on presentation
+
+John Bush: Worked on presentation
