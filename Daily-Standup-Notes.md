@@ -258,3 +258,17 @@ Isaac Lopez: Worked on presentation
 Josh Cohen: Worked on presentation
 
 John Bush: Worked on presentation
+
+                                                 ---9/2 Standup---
+
+Jordan Steltz: Gave project 0 presentation, started studying for the admin certification test, and is planning out a time to schedule it for
+
+Bo Kang: Gave project 0 presentation, also started studying for the admin certification test
+
+Ryan Macklin: Gave project 0 presentation
+
+Josh Cohen: Gave project 0 presentation
+
+John Bush: Gave project 0 presentation
+
+Isaac Lopez: Was moved to team synergy :(
